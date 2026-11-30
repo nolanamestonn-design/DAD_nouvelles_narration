@@ -80,9 +80,29 @@ On imagine que le visiteur scan un nouveau mot, ici le "SANG" et la meme procèd
 Premier test du deuxième mot
 
 ![Ma première idée](25.png)
-Premiere modifcation du design des mots à scanné, à l'aide de claude j'ai réajuster le design en donnant un design plus simple. Je veux que les joeurs se concentre sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux qui était aussi generer par claude. J'ai opté pour la police Russo One, c'est une police épaisse avec angles arrondis, très proche des logos de jeux de course ou de combat des années 90.
+Premiere modifcation du design des mots à scanné, à l'aide de claude j'ai réajuster le design en donnant un design plus simple. Je veux que les joeurs se concentre sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux qui était aussi generer par claude. 
+
+![Ma première idée](28.png)
+J'ai opté pour la police Russo One, c'est une police épaisse avec angles arrondis, très proche des logos de jeux de course ou de combat des années 90.
 
 ![Ma première idée](26.png)
 Modifications du design du panneaux du mot : sang 
 ![Ma première idée](27.png)
 Nouveau mot, et nouvelle situation 
+![Ma première idée](29.png)
+J'ai eu l'idee de creer un qr code qui permet une fois scanner de rediriger tous les joeurs possedants un télephone android ou apple vers le scanner de mon jeu
+![Ma première idée](30.png)
+Premier test de mise en espace des trois premiers mots et du qrcode
+![Ma première idée](31.png)
+Le joeur scan le mot de son choix
+
+![Ma première idée](32.png)
+Le joeur à trois essaies pour trouver le mot complet.
+![Ma première idée](33.png)
+![Ma première idée](34.png)
+![Ma première idée](35.png)
+En voyant mes camarades faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre sa plus amusant en les installant partout dans un espace et en mettant un systeme de progression pour inciter les joeurs et à scanner tous les mots.
+![Ma première idée](36.png)
+![Ma première idée](37.png)
+![Ma première idée](38.png)
+Des que tous les mots sont scanné le joeurs obtiens un messsage de recompense pour avoir tout scanné
