@@ -76,5 +76,8 @@ Une fois fini le visiteur peut alors rescanné un mot/phrase et ainsi de suite.
 ![Ma première idée](21.png)
 On imagine que le visiteur scan un nouveau mot, ici le "SANG" et la meme procèdure s'effectue.
 
-
 ![Ma première idée](24.png)
+Premier test du deuxième mot
+
+![Ma première idée](25.png)
+Premiere modifcation du design des mots à scanné, à l'aide de claude j'ai réajuster le design en donnant un design plus simple. Je veux que les joeurs se concentre sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux qui était aussi generer par claude. J'ai opté pour la police Russo One, c'est une police épaisse avec angles arrondis, très proche des logos de jeux de course ou de combat des années 90.
