@@ -79,37 +79,55 @@ Si le visiteur trouve le bon terme, la mention « BONNE RÉPONSE » s'affiche. L
 De même si le visiteur se trompe, un message « RATÉ » s'affiche ainsi que la même composition que si la personne avait réussi, Le comparatif, la description et l'erreur du visiteur, ce qu'il à écrit et ce qu'il aurait du mettre pour obtenir le message « BONNE RÉPONSE ».
 
 ![Ma première idée](23.png)
-Une fois fini le visiteur peut alors rescanné un mot/phrase et ainsi de suite.
+Une fois sa lecture terminée, le joueur peut alors re scanné un mot et ainsi de suite jusqu’à tous les trouver.
 
 ![Ma première idée](21.png)
-On imagine que le visiteur scan un nouveau mot, ici le « SANG » et la meme procèdure s'effectue.
+Exemple d’un deuxième mot panneau avec un mot généré par claude, le joueur scan un nouveau mot, ici le « SANG » et la même procédure s'effectue.
 
 ![Ma première idée](24.png)
-Premier test du deuxième mot
 
 ![Ma première idée](25.png)
-Premiere modifcation du design des mots à scanné, à l'aide de claude j'ai réajuster le design en donnant un design plus simple. Je veux que les joeurs se concentre sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux qui était aussi generer par claude. 
+Première modification du design des mots à scanné, à l'aide de claude j'ai réajusté le design en donnant un design plus simple. 
+
+Je veux que les joueurs se concentrent sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux.
 
 ![Ma première idée](28.png)
 J'ai opté pour la police Russo One, c'est une police épaisse avec angles arrondis, très proche des logos de jeux de course ou de combat des années 90.
 
+ C’est à mon sens une police claire et lisible de loin, et concernant les points d'ancrages pour les scans de l’ARKIT c’est optimal. 
+
 ![Ma première idée](26.png)
-Modifications du design du panneaux du mot : sang 
+Je souhaite garder une cohérence graphique entre mes mots, même s' ils ne font pas partie de la même catégorie de censure ça permet aux joueur d’etre face a quelque de très neutre et de ne pas l'avoir d'indice visuel trop rapidement  
+
 ![Ma première idée](27.png)
-Nouveau mot, et nouvelle situation 
+Nouveau mot et nouvelle situation, une nouvelle comparaison avec un nouveau mot à deviner, je continu la même procédure que mes mots précédents. 
+
+Je demande à claude de me générer dans le même style le mot caviarder avec la police Russo one je glisse l’image dans le code ainsi que mes deux images de comparaison en lien avec le mot et une description qui vient expliquer de façon pédagogique le pourquoi du comment la version occidentale/locale à modifier tels éléments graphiques ou textes.
 ![Ma première idée](29.png)
-J'ai eu l'idee de creer un qr code qui permet une fois scanner de rediriger tous les joeurs possedants un télephone android ou apple vers le scanner de mon jeu
+J'ai eu l'idée de générer un qr code qui permettra une fois scanner de rediriger tous les joueurs possédants un téléphone android ou apple d'être envoyé sur la page du site web de mon mini jeu. 
+
 ![Ma première idée](30.png)
-Premier test de mise en espace des trois premiers mots et du qrcode
+Suite au scan du qr code une camarade à eu accès au site du mini jeu. C'était mon premier test de mise en espace. J'ai alors mis mes trois premiers mots et le qr code. 
+
 ![Ma première idée](31.png)
-Le joeur scan le mot de son choix
+Ma camarade à commencé à scanner l’un des trois mots de son choix, j’ai juste mis cote à cote mes trois premiers mots, il n’y a pas d’ordre de scannage, elle à donc commencer par celui de sont choix.
 
 ![Ma première idée](32.png)
-Le joeur à trois essaies pour trouver le mot complet.
+Un système de vie est mis en place évidemment pour rappeler l’aspect jeu vidéo ludique et rendre cette expérience divertissante, ce système de vies et aussi présent pour ne pas bloquer les joueurs et qu'ils puissent accèder aux informations que je veux transmettre.
+
+ L’objectif est de leurs fournir des connaissances autour du sujet qui concerne la censure de localisation dans le domaine du jeux-vidéo. Le joueur à alors trois essais pour trouver le mot complet. 
+
+Si il échoue une première fois un indice dévoilant la catégorie dans laquelle appartient le mot apparaît, et au bout de deux erreurs une lettre dans la partie caviardée se dévoile. 
+
 ![Ma première idée](33.png)
+Après ce premier test avec ma camarade, nous avons eu un rapide échange, je voulais savoir si le jeu était intuitif, clair et cohérent dans ce que je voulais transmettre. Elle m'affirme que le jeu est clair, les consignes sont simples et l’interface est intuitive. 
+
 ![Ma première idée](34.png)
+En voyant ma camarade faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre sa plus amusant en les installant partout dans un espace et en mettant un systeme de progression pour inciter les joeurs et à scanner tous les mots.
+
 ![Ma première idée](35.png)
-En voyant mes camarades faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre sa plus amusant en les installant partout dans un espace et en mettant un systeme de progression pour inciter les joeurs et à scanner tous les mots.
+
+
 ![Ma première idée](36.png)
 ![Ma première idée](37.png)
 ![Ma première idée](38.png)
