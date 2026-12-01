@@ -123,10 +123,12 @@ Si il échoue une première fois un indice dévoilant la catégorie dans laquell
 Après ce premier test avec ma camarade, nous avons eu un rapide échange, je voulais savoir si le jeu était intuitif, clair et cohérent dans ce que je voulais transmettre. Elle m'affirme que le jeu est clair, les consignes sont simples et l’interface est intuitive. 
 
 ![Ma première idée](34.png)
-En voyant ma camarade faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre sa plus amusant en les installant partout dans un espace et en mettant un systeme de progression pour inciter les joeurs et à scanner tous les mots.
+En voyant ma camarade faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre ça encore plus divertissant en les installant partout dans un espace. 
+
+Je vais mettre en place un système de progression pour inciter les joueurs à scanner tous les mots et surtout à les chercher, un peu comme si nous étions joueurs mais aussi acteurs, on va pas seulement jouer on va parcourir un espace comme si on parcourir des donnée piraté on qu’on changé de localisation ce qui fait échos avec le titre de mon projet, la censure de localisation dans le jeu vidéo.
 
 ![Ma première idée](35.png)
-
+Premier apparation du sytemes de progression sous formes de dossier à obtenir, une fois tous les dossier obtenues un message de félicitaions apparait.
 
 ![Ma première idée](36.png)
 ![Ma première idée](37.png)
