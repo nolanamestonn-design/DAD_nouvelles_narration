@@ -158,6 +158,7 @@ Sur un autre google doc j'ai copié collé l'ensemble de ma discussion avec l'IA
 
 ![Ma première idée](45.png)
 Nouveau mot, nouvelle situation et je continue la même démarches que les précédents mots ainsi de suite.
+
 ![Ma première idée](46.png)
 
 ![Ma première idée](47.png)
