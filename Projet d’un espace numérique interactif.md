@@ -62,24 +62,27 @@ Le joueur scanne le qr code est le menu principal apparaît, concernant le menu 
 Une animation de caviardage se joue sur le mot caviardés pour représenter graphiquement ce que signifie ce terme. Les consignes du jeu indiqué en dessous du titre ainsi que le bouton “commencer” c’est  alors que le mini jeu démarre le scan. 
 
 ![Ma première idée](20.png)
-Le premier design réaliser par claude pour effectuer mon test de scan.
+Premier design réalisé avec l'aide de Claude, conçu pour tester la reconnaissance des mots caviardés par l'application.
+
 ![Ma première idée](8.png)
-Mon premier test de scan, le premier mot choisi était "CHAMPAGNE", J'ai installé sur mon terminal node-v26.13.1.pkg et j'ai également installer l'IA "Claude" je lui ai transmis toutes ma conversation que j'avais sur claude.ai sur le web. Je lui fais comprendre mes attentes sur le projet il m'a générer le site et m'as conseillé de mettre "MindAR" pour que tous les appareils numérique puisse etre compatibles avec le scan, Android/Apple. 
+Mon premier test de scan, le premier mot choisi était « CHAMPAGNE », J'ai installé sur mon terminal node-v26.13.1.pkg et j'ai également installer l'IA « Claude » je lui ai transmis toutes ma conversation que j'avais sur claude.ai sur le web.
+
+ Je lui fais comprendre mes attentes sur le projet il m'a généré le site et m'a conseillé de mettre "MindAR" pour que tous les appareils numériques puissent être compatibles avec le scan, Android/Apple.
 
 ![Ma première idée](11.png)
-Le mot ou la phrase caviardé une fois scanné renverra le visiteur sur une barre de saisie de texte, il devra alors entrer sa réponse en trouvant la bonne terminologie du mot caviarder.
+Une fois le mot caviardé scanné, une barre de saisie s'affiche et le visiteur doit deviner et taper le terme censuré.
 
 ![Ma première idée](12.png)
-Si le visiteur trouve la bonne terminologie, la "BONNE RÉPONSE" s'affiche ainsi que les images étant en lien avec le mot ou la phrase. Un comparatif entre le jeu dans sa version originale et dans sa version locale apparait suivi d'une descrption expliquant pourquoi le mot/phrases à suscité des procèdures de modifications dans la version localisée 
+Si le visiteur trouve le bon terme, la mention « BONNE RÉPONSE » s'affiche. Le mot est alors révélé et est accompagné de deux images qui comparent la version originale du jeu et sa version localisée. Une courte description explique enfin pourquoi cet élément a été modifié, voire censuré, lors de la localisation.
 
 ![Ma première idée](13.png)
-De meme si le visiteur se trompe, un message "RATÉ" s'affichera ainsi que la meme composition que si la personne avait réussi, Le comparatif, la description et l'erreur du visiteur, ce qu'il à écrit et ce qu'il aurait du mettre pour obtenir le message "BONNE RÉPONSE".
+De même si le visiteur se trompe, un message « RATÉ » s'affiche ainsi que la même composition que si la personne avait réussi, Le comparatif, la description et l'erreur du visiteur, ce qu'il à écrit et ce qu'il aurait du mettre pour obtenir le message « BONNE RÉPONSE ».
 
 ![Ma première idée](23.png)
 Une fois fini le visiteur peut alors rescanné un mot/phrase et ainsi de suite.
 
 ![Ma première idée](21.png)
-On imagine que le visiteur scan un nouveau mot, ici le "SANG" et la meme procèdure s'effectue.
+On imagine que le visiteur scan un nouveau mot, ici le « SANG » et la meme procèdure s'effectue.
 
 ![Ma première idée](24.png)
 Premier test du deuxième mot
