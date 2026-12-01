@@ -5,16 +5,16 @@ La thématique : La Censure sur Internet
 Créer un espace d’interaction avec des oeuvres, des sites, des artistes censurés 
 
 Matériel : Casque VR ? Téléphone ? Structure ?
+
 ![Ma première idée](1.jpeg)
-La Censure de Localisation d'un jeu video
+La Censure de Localisation dans le jeu-vidéo
 
 ![Ma première idée](2.jpeg)
-Faire des comparaison entre un jeu avec version original et la version dans laquel le jeu est distribue.
-En fonction de la politique d'un pays et ses accords de confidentialite, un jeu video peut subir des modifications importantes ou des details.
+Faire des comparaison entre un jeu avec version originale et la version dans lequel le jeu est distribué. En fonction de la politique d'un pays et ses accords de confidentialité, un jeu vidéo peut subir des modifications importantes ou des détails.
 
-Pour qu'un jeu soit jouable est distribué légalement dans les pays suspectible d'interdire un jeu, l'editeur ou le studio doit suivre des processus d'adaption technique, juridique et culturelle.
+Pour qu'un jeu soit jouable est distribué légalement dans les pays susceptible d'interdire un jeu, l'éditeur ou le studio doit suivre des processus d'adaptation technique, juridique et culturelle.
+Un jeu vidéo peut recevoir plusieurs versions différentes d'un pays à l'autre.
 
-Un jeu vidéo peut recevoir plusieurs version différentes d'un pays à l'autre.
 ![Ma première idée](14.png)
 
 Nouveau termes appris : Le CAVIARDAGE
@@ -22,11 +22,14 @@ C'est caché une partie d'un mot ou d'une phrase.
 
 ![Ma première idée](3.jpeg)
 
-Mes premiers essaie pour comprendre ce qu'est le caviardage. 
+Mes premiers essais pour comprendre ce qu'est le caviardage.
 
-Une premiere idée me vient, faire un site avec un mini jeu basé sur le caviardage.
+Une première idée me vient, faire un site avec un mini jeu basé sur le caviardage.
+
 ![Ma première idée](15.png)
- A l'aide de claude j'ai pu avoir un premier site web avec 5 session différentes composées de 3 manches différentes. Chaque joeur devaient compléter les mots en français puis en anglais avec ce qu'ils leurs viens  à l'esprit.
+ A l'aide de claude j'ai pu avoir un premier site web avec 5 sessions différentes composées de 3 manches différentes. 
+ 
+ Chaque joueur devait compléter les mots en français puis en anglais avec ce qu'ils leurs vient à l'esprit.
 
 ![Ma première idée](5.png)
 
@@ -37,8 +40,8 @@ L'idée de proposer le même mot d'abord en français, puis en anglais, était d
 ![Ma première idée](17.png)
 ![Ma première idée](18.png)
 ![Ma première idée](19.png)
+Suite à cette idée une autre m'est parvenue, reprendre mes deux premières idées et voir ce que ça peut donner ensemble. 
 
-Suite à cette idée une autre m'est parvenue, reprendre mes deux premières idées et voir ce que sa peut donner ensemble.
 ![Ma première idée](4.jpeg)
 
 
@@ -48,13 +51,15 @@ L'idée est de créer un espace interactif et ludique où l'on peut retrouver, s
 Prenons l'exemple du mot « Champagne ». Dans Super Mario Kart, dans la version originale japonaise, lorsque Bowser monte sur la première marche du podium, il boit une bouteille de champagne d'une traite. Dans la version localisée, la bouteille est toujours présente, mais Bowser se contente de la tenir à la main.
 
 ![Ma première idée](7.png)
-Premier design du site, les spectateurs une fois le mots caviardés scannée sera redirigé vers se site web.
+Voici le premier design du site, les spectateurs une fois les mots caviardés scannée seront alors redirigés vers ce site web.
 
 ![Ma première idée](9.png)
-J'ai proposer à claude une interface rappelant plus les jeu-vidéo pour resster dans la thématique et en gardant à l'esprit l'idée de censure et de Caviardage.
+J'ai proposé à Claude une interface rappelant plus le design des jeux vidéo pour rester dans l’environnement du sujet abordé et en gardant à l'esprit l'idée de censure et de caviardage.
 
 ![Ma première idée](10.png)
-Le joueur commence alors le mini jeu en appuyant sur "commencer"
+Le joueur scanne le qr code est le menu principal apparaît, concernant le menu principal le titre au centre “Mots CAVIARDÉS“ rappel le sujet principal du site web. 
+
+Une animation de caviardage se joue sur le mot caviardés pour représenter graphiquement ce que signifie ce terme. Les consignes du jeu indiqué en dessous du titre ainsi que le bouton “commencer” c’est  alors que le mini jeu démarre le scan. 
 
 ![Ma première idée](20.png)
 Le premier design réaliser par claude pour effectuer mon test de scan.
