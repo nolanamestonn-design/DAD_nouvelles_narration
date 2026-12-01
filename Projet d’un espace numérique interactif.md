@@ -128,9 +128,41 @@ En voyant ma camarade faire les premiers essai de mon jeu, j'ai eu l'idée de ne
 Je vais mettre en place un système de progression pour inciter les joueurs à scanner tous les mots et surtout à les chercher, un peu comme si nous étions joueurs mais aussi acteurs, on va pas seulement jouer on va parcourir un espace comme si on parcourir des donnée piraté on qu’on changé de localisation ce qui fait échos avec le titre de mon projet, la censure de localisation dans le jeu vidéo.
 
 ![Ma première idée](35.png)
-Premier apparation du sytemes de progression sous formes de dossier à obtenir, une fois tous les dossier obtenues un message de félicitaions apparait.
+Première apparition du système de progression sous formes de dossier à obtenir, une fois tous les dossier obtenues un message de récompense apparaît.
 
 ![Ma première idée](36.png)
+Deuxième dossier obtenu ! 
+
 ![Ma première idée](37.png)
+Dernier dossier obtenu ! Une fois le dernier mot trouver parmis tous les dossier à chercher le message de récompense apparaît
+
 ![Ma première idée](38.png)
-Des que tous les mots sont scanné le joeurs obtiens un messsage de recompense pour avoir tout scanné
+Le message de récompense est obtenu, le joueur à tout scanné, le jeu est terminé.
+
+![Ma première idée](39.png)
+Lors de mon premier test ma camarade avait des difficultés avec certains mot en français, le mot SANG était pour elle une évidence, elle savait que c'était sa mais impossible de traduire elle n'avais que le mot en traduction anglaise, elle était alors bloqué.
+
+J'ai donc mis deux cases à choisir en fonction de la langue à laquelle le joueur est le plus à l'aise pour découvrir le mot, le mot en français ou en anglais reste le même et à la même signification. Si un joueur décide de cliquer sur English il va donc pouvoir entrer le mot qui pense avoir trouver en anglais et une fois trouver ou les trois vie perdue, il aura aussi accès aux comparatif de la version original du jeu et sa version locale censuré accompagnée d'une description mais donc en anglais car sa réponse à était rédigé en anglais.
+
+![Ma première idée](40.png)
+Sur un google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le web, j'ai donc une trace globale de mes prompts ce qui mon permit d'avoir les résultats présents.
+
+![Ma première idée](41.png)
+
+![Ma première idée](42.png)
+Sur un autre google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le terminal cette fois, j'ai donc une trace globale de mes prompts également, est le plus important j'ai donc toutes les démarches que l'IA à du effectuer pour pouvoir produire et générer des visuels.
+
+![Ma première idée](43.png)
+
+![Ma première idée](44.png)
+
+![Ma première idée](45.png)
+Nouveau mot, nouvelle situation et je continue la même démarches que les précédents mots ainsi de suite.
+![Ma première idée](46.png)
+
+![Ma première idée](47.png)
+
+![Ma première idée](48.png)
+
+![Ma première idée](49.png)
+
