@@ -87,7 +87,7 @@ De même si le visiteur se trompe, un message « RATÉ » s'affiche ainsi que la
 Une fois sa lecture terminée, le joueur peut alors re scanné un mot et ainsi de suite jusqu’à tous les trouver.
 
 ![Ma première idée](53.png)
-Clyde mandellin
+Clyde Mandelin est connu sous les pseudonymes Mato ou Tomato et est un traducteur professionnel américain spécialisé dans la localisation de jeux vidéo et d'animes du japonais vers l'anglais, ainsi qu'un auteur d'ouvrages sur la traduction vidéoludique.
 
 
 ![Ma première idée](54.png)
