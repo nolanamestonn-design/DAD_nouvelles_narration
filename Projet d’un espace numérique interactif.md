@@ -43,6 +43,8 @@ L'idée de proposer le même mot d'abord en français, puis en anglais, était d
 Suite à cette idée une autre m'est parvenue, reprendre mes deux premières idées et voir ce que ça peut donner ensemble. 
 
 ![Ma première idée](4.jpeg)
+![Ma première idée](52.png)
+Jenny Holzer, Redaction Paintings 
 
 
 L'idée est de créer un espace interactif et ludique où l'on peut retrouver, sur les murs, une liste de mots caviardés issus du domaine du jeu vidéo. Ces mots font référence à des modifications, voire à des censures, apportées à la version localisée d'un jeu par rapport à sa version originale. Les spectateurs sont invités à scanner les mots ou phrases caviardés, qui s'affichent ensuite sur un écran d'ordinateur : ils doivent alors en deviner la terminologie. Une fois le mot trouvé, la partie caviardée est dévoilée, accompagnée d'une courte description et de deux images en lien avec le mot.
@@ -75,12 +77,23 @@ Une fois le mot caviardé scanné, une barre de saisie s'affiche et le visiteur 
 ![Ma première idée](12.png)
 Si le visiteur trouve le bon terme, la mention « BONNE RÉPONSE » s'affiche. Le mot est alors révélé et est accompagné de deux images qui comparent la version originale du jeu et sa version localisée. Une courte description explique enfin pourquoi cet élément a été modifié, voire censuré, lors de la localisation.
 
+![Ma première idée](51.png)
+Super Mario Clouds de Cory Arcangel (2002)
+
 ![Ma première idée](13.png)
 De même si le visiteur se trompe, un message « RATÉ » s'affiche ainsi que la même composition que si la personne avait réussi, Le comparatif, la description et l'erreur du visiteur, ce qu'il à écrit et ce qu'il aurait du mettre pour obtenir le message « BONNE RÉPONSE ».
 
 ![Ma première idée](23.png)
 Une fois sa lecture terminée, le joueur peut alors re scanné un mot et ainsi de suite jusqu’à tous les trouver.
 
+![Ma première idée](53.png)
+Clyde mandellin
+
+
+![Ma première idée](54.png)
+La localisation de jeux et les politiques de contenu de Nintendo of America dans les années 1990
+
+![Ma première idée](55.png)
 ![Ma première idée](21.png)
 Exemple d’un deuxième mot panneau avec un mot généré par claude, le joueur scan un nouveau mot, ici le « SANG » et la même procédure s'effectue.
 
