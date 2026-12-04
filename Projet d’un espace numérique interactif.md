@@ -4,7 +4,7 @@ La thématique : La Censure sur Internet
 
 Créer un espace d’interaction avec des oeuvres, des sites, des artistes censurés 
 
-Matériel : Casque VR ? Téléphone ? Structure ?  dfvf
+Matériel : Casque VR ? Téléphone ? Structure ?  
 
 ![Ma première idée](1.jpeg)
 La Censure de Localisation dans le jeu-vidéo
@@ -180,3 +180,32 @@ Nouveau mot, nouvelle situation et je continue la même démarches que les préc
 
 ![Ma première idée](49.png)
 
+![Ma première idée](56.png)
+
+![Ma première idée](57.png)
+
+![Ma première idée](58.png)
+
+![Ma première idée](50.png)
+
+![Ma première idée](59.png)
+
+![Ma première idée](60.png)
+
+![Ma première idée](61.png)
+
+![Ma première idée](62.png)
+
+![Ma première idée](63.png)
+
+![Ma première idée](64.png)
+
+![Ma première idée](65.png)
+
+![Ma première idée](66.png)
+
+![Ma première idée](67.png)
+
+![Ma première idée](68.png)
+
+![Ma première idée](69.png)
