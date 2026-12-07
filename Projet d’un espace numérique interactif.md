@@ -6,44 +6,44 @@ Créer un espace d’interaction avec des oeuvres, des sites, des artistes censu
 
 Matériel : Casque VR ? Téléphone ? Structure ?  
 
-![Ma première idée](1.jpeg)
+![Ma première idée](images/1.jpeg)
 La Censure de Localisation dans le jeu-vidéo
 
-![Ma première idée](2.jpeg)
+![Ma première idée](images/2.jpeg)
 Faire des comparaison entre un jeu avec version originale et la version dans lequel le jeu est distribué. En fonction de la politique d'un pays et ses accords de confidentialité, un jeu vidéo peut subir des modifications importantes ou des détails.
 
 Pour qu'un jeu soit jouable est distribué légalement dans les pays susceptible d'interdire un jeu, l'éditeur ou le studio doit suivre des processus d'adaptation technique, juridique et culturelle.
 Un jeu vidéo peut recevoir plusieurs versions différentes d'un pays à l'autre.
 
-![Ma première idée](14.png)
+![Ma première idée](images/14.png)
 
 Nouveau termes appris : Le CAVIARDAGE
 C'est caché une partie d'un mot ou d'une phrase.
 
-![Ma première idée](3.jpeg)
+![Ma première idée](images/3.jpeg)
 
 Mes premiers essais pour comprendre ce qu'est le caviardage.
 
 Une première idée me vient, faire un site avec un mini jeu basé sur le caviardage.
 
-![Ma première idée](15.png)
+![Ma première idée](images/15.png)
  A l'aide de claude j'ai pu avoir un premier site web avec 5 sessions différentes composées de 3 manches différentes. 
  
  Chaque joueur devait compléter les mots en français puis en anglais avec ce qu'ils leurs vient à l'esprit.
 
-![Ma première idée](5.png)
+![Ma première idée](images/5.png)
 
-![Ma première idée](6.png)
+![Ma première idée](images/6.png)
 L'idée de proposer le même mot d'abord en français, puis en anglais, était de voir si les joueurs seraient influencés par leur première réponse. J'ai fait jouer quatre camarades de classe et un enseignant. Dans la majorité des cas, ils ont eu le réflexe de traduire leur réponse française. Quand le mot trouvé en français était lié à la liberté, ils complétaient le mot anglais caviardé avec le même sens, sans se poser de question (par exemple, « liberté » devenait « freedom »). Certains n'ont pas cherché plus loin : ils n'ont pas envisagé d'autres terminaisons possibles pour le mot anglais proposé.
 
-![Ma première idée](16.png)
-![Ma première idée](17.png)
-![Ma première idée](18.png)
-![Ma première idée](19.png)
+![Ma première idée](images/16.png)
+![Ma première idée](images/17.png)
+![Ma première idée](images/18.png)
+![Ma première idée](images/19.png)
 Suite à cette idée une autre m'est parvenue, reprendre mes deux premières idées et voir ce que ça peut donner ensemble. 
 
-![Ma première idée](4.jpeg)
-![Ma première idée](52.png)
+![Ma première idée](images/4.jpeg)
+![Ma première idée](images/52.png)
 Jenny Holzer, Redaction Paintings 
 
 
@@ -52,151 +52,151 @@ L'idée est de créer un espace interactif et ludique où l'on peut retrouver, s
 
 Prenons l'exemple du mot « Champagne ». Dans Super Mario Kart, dans la version originale japonaise, lorsque Bowser monte sur la première marche du podium, il boit une bouteille de champagne d'une traite. Dans la version localisée, la bouteille est toujours présente, mais Bowser se contente de la tenir à la main.
 
-![Ma première idée](7.png)
+![Ma première idée](images/7.png)
 Voici le premier design du site, les spectateurs une fois les mots caviardés scannée seront alors redirigés vers ce site web.
 
-![Ma première idée](9.png)
+![Ma première idée](images/9.png)
 J'ai proposé à Claude une interface rappelant plus le design des jeux vidéo pour rester dans l’environnement du sujet abordé et en gardant à l'esprit l'idée de censure et de caviardage.
 
-![Ma première idée](10.png)
+![Ma première idée](images/10.png)
 Le joueur scanne le qr code est le menu principal apparaît, concernant le menu principal le titre au centre “Mots CAVIARDÉS“ rappel le sujet principal du site web. 
 
 Une animation de caviardage se joue sur le mot caviardés pour représenter graphiquement ce que signifie ce terme. Les consignes du jeu indiqué en dessous du titre ainsi que le bouton “commencer” c’est  alors que le mini jeu démarre le scan. 
 
-![Ma première idée](20.png)
+![Ma première idée](images/20.png)
 Premier design réalisé avec l'aide de Claude, conçu pour tester la reconnaissance des mots caviardés par l'application.
 
-![Ma première idée](8.png)
+![Ma première idée](images/8.png)
 Mon premier test de scan, le premier mot choisi était « CHAMPAGNE », J'ai installé sur mon terminal node-v26.13.1.pkg et j'ai également installer l'IA « Claude » je lui ai transmis toutes ma conversation que j'avais sur claude.ai sur le web.
 
  Je lui fais comprendre mes attentes sur le projet il m'a généré le site et m'a conseillé de mettre "MindAR" pour que tous les appareils numériques puissent être compatibles avec le scan, Android/Apple.
 
-![Ma première idée](11.png)
+![Ma première idée](images/11.png)
 Une fois le mot caviardé scanné, une barre de saisie s'affiche et le visiteur doit deviner et taper le terme censuré.
 
-![Ma première idée](12.png)
+![Ma première idée](images/12.png)
 Si le visiteur trouve le bon terme, la mention « BONNE RÉPONSE » s'affiche. Le mot est alors révélé et est accompagné de deux images qui comparent la version originale du jeu et sa version localisée. Une courte description explique enfin pourquoi cet élément a été modifié, voire censuré, lors de la localisation.
 
-![Ma première idée](51.png)
+![Ma première idée](images/51.png)
 Super Mario Clouds de Cory Arcangel (2002)
 
-![Ma première idée](13.png)
+![Ma première idée](images/13.png)
 De même si le visiteur se trompe, un message « RATÉ » s'affiche ainsi que la même composition que si la personne avait réussi, Le comparatif, la description et l'erreur du visiteur, ce qu'il à écrit et ce qu'il aurait du mettre pour obtenir le message « BONNE RÉPONSE ».
 
-![Ma première idée](23.png)
+![Ma première idée](images/23.png)
 Une fois sa lecture terminée, le joueur peut alors re scanné un mot et ainsi de suite jusqu’à tous les trouver.
 
-![Ma première idée](53.png)
+![Ma première idée](images/53.png)
 Clyde Mandelin est connu sous les pseudonymes Mato ou Tomato et est un traducteur professionnel américain spécialisé dans la localisation de jeux vidéo et d'animes du japonais vers l'anglais, ainsi qu'un auteur d'ouvrages sur la traduction vidéoludique.
 
 
-![Ma première idée](54.png)
+![Ma première idée](images/54.png)
 La localisation de jeux et les politiques de contenu de Nintendo of America dans les années 1990
 
-![Ma première idée](55.png)
-![Ma première idée](21.png)
+![Ma première idée](images/55.png)
+![Ma première idée](images/21.png)
 Exemple d’un deuxième mot panneau avec un mot généré par claude, le joueur scan un nouveau mot, ici le « SANG » et la même procédure s'effectue.
 
 ![Ma première idée](24.png)
 
-![Ma première idée](25.png)
+![Ma première idée](images/25.png)
 Première modification du design des mots à scanné, à l'aide de claude j'ai réajusté le design en donnant un design plus simple. 
 
 Je veux que les joueurs se concentrent sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux.
 
-![Ma première idée](28.png)
+![Ma première idée](images/28.png)
 J'ai opté pour la police Russo One, c'est une police épaisse avec angles arrondis, très proche des logos de jeux de course ou de combat des années 90.
 
  C’est à mon sens une police claire et lisible de loin, et concernant les points d'ancrages pour les scans de l’ARKIT c’est optimal. 
 
-![Ma première idée](26.png)
+![Ma première idée](images/26.png)
 Je souhaite garder une cohérence graphique entre mes mots, même s' ils ne font pas partie de la même catégorie de censure ça permet aux joueur d’etre face a quelque de très neutre et de ne pas l'avoir d'indice visuel trop rapidement  
 
-![Ma première idée](27.png)
+![Ma première idée](images/27.png)
 Nouveau mot et nouvelle situation, une nouvelle comparaison avec un nouveau mot à deviner, je continu la même procédure que mes mots précédents. 
 
 Je demande à claude de me générer dans le même style le mot caviarder avec la police Russo one je glisse l’image dans le code ainsi que mes deux images de comparaison en lien avec le mot et une description qui vient expliquer de façon pédagogique le pourquoi du comment la version occidentale/locale à modifier tels éléments graphiques ou textes.
-![Ma première idée](29.png)
+![Ma première idée](images/29.png)
 J'ai eu l'idée de générer un qr code qui permettra une fois scanner de rediriger tous les joueurs possédants un téléphone android ou apple d'être envoyé sur la page du site web de mon mini jeu. 
 
-![Ma première idée](30.png)
+![Ma première idée](images/30.png)
 Suite au scan du qr code une camarade à eu accès au site du mini jeu. C'était mon premier test de mise en espace. J'ai alors mis mes trois premiers mots et le qr code. 
 
-![Ma première idée](31.png)
+![Ma première idée](images/31.png)
 Ma camarade à commencé à scanner l’un des trois mots de son choix, j’ai juste mis cote à cote mes trois premiers mots, il n’y a pas d’ordre de scannage, elle à donc commencer par celui de sont choix.
 
-![Ma première idée](32.png)
+![Ma première idée](images/32.png)
 Un système de vie est mis en place évidemment pour rappeler l’aspect jeu vidéo ludique et rendre cette expérience divertissante, ce système de vies et aussi présent pour ne pas bloquer les joueurs et qu'ils puissent accèder aux informations que je veux transmettre.
 
  L’objectif est de leurs fournir des connaissances autour du sujet qui concerne la censure de localisation dans le domaine du jeux-vidéo. Le joueur à alors trois essais pour trouver le mot complet. 
 
 Si il échoue une première fois un indice dévoilant la catégorie dans laquelle appartient le mot apparaît, et au bout de deux erreurs une lettre dans la partie caviardée se dévoile. 
 
-![Ma première idée](33.png)
+![Ma première idée](images/33.png)
 Après ce premier test avec ma camarade, nous avons eu un rapide échange, je voulais savoir si le jeu était intuitif, clair et cohérent dans ce que je voulais transmettre. Elle m'affirme que le jeu est clair, les consignes sont simples et l’interface est intuitive. 
 
-![Ma première idée](34.png)
+![Ma première idée](images/34.png)
 En voyant ma camarade faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre ça encore plus divertissant en les installant partout dans un espace. 
 
 Je vais mettre en place un système de progression pour inciter les joueurs à scanner tous les mots et surtout à les chercher, un peu comme si nous étions joueurs mais aussi acteurs, on va pas seulement jouer on va parcourir un espace comme si on parcourir des donnée piraté on qu’on changé de localisation ce qui fait échos avec le titre de mon projet, la censure de localisation dans le jeu vidéo.
 
-![Ma première idée](35.png)
+![Ma première idée](images/35.png)
 Première apparition du système de progression sous formes de dossier à obtenir, une fois tous les dossier obtenues un message de récompense apparaît.
 
-![Ma première idée](36.png)
+![Ma première idée](images/36.png)
 Deuxième dossier obtenu ! 
 
-![Ma première idée](37.png)
+![Ma première idée](images/37.png)
 Dernier dossier obtenu ! Une fois le dernier mot trouver parmis tous les dossier à chercher le message de récompense apparaît
 
-![Ma première idée](38.png)
+![Ma première idée](images/38.png)
 Le message de récompense est obtenu, le joueur à tout scanné, le jeu est terminé.
 
-![Ma première idée](39.png)
+![Ma première idée](images/39.png)
 Lors de mon premier test ma camarade avait des difficultés avec certains mot en français, le mot SANG était pour elle une évidence, elle savait que c'était sa mais impossible de traduire elle n'avais que le mot en traduction anglaise, elle était alors bloqué.
 
 J'ai donc mis deux cases à choisir en fonction de la langue à laquelle le joueur est le plus à l'aise pour découvrir le mot, le mot en français ou en anglais reste le même et à la même signification. Si un joueur décide de cliquer sur English il va donc pouvoir entrer le mot qui pense avoir trouver en anglais et une fois trouver ou les trois vie perdue, il aura aussi accès aux comparatif de la version original du jeu et sa version locale censuré accompagnée d'une description mais donc en anglais car sa réponse à était rédigé en anglais.
 
-![Ma première idée](40.png)
+![Ma première idée](images/40.png)
 Sur un google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le web, j'ai donc une trace globale de mes prompts ce qui mon permit d'avoir les résultats présents.
 
-![Ma première idée](41.png)
+![Ma première idée](images/41.png)
 
-![Ma première idée](42.png)
+![Ma première idée](images/42.png)
 Sur un autre google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le terminal cette fois, j'ai donc une trace globale de mes prompts également, est le plus important j'ai donc toutes les démarches que l'IA à du effectuer pour pouvoir produire et générer des visuels.
 
-![Ma première idée](43.png)
+![Ma première idée](images/43.png)
 
-![Ma première idée](44.png)
+![Ma première idée](images/44.png)
 
-![Ma première idée](45.png)
+![Ma première idée](images/45.png)
 Nouveau mot, nouvelle situation et je continue la même démarches que les précédents mots ainsi de suite.
 
-![Ma première idée](46.png)
+![Ma première idée](images/46.png)
 
-![Ma première idée](47.png)
+![Ma première idée](images/47.png)
 
-![Ma première idée](48.png)
+![Ma première idée](images/48.png)
 
-![Ma première idée](49.png)
+![Ma première idée](images/49.png)
 
-![Ma première idée](56.png)
+![Ma première idée](images/56.png)
 
-![Ma première idée](57.png)
+![Ma première idée](images/57.png)
 
-![Ma première idée](58.png)
+![Ma première idée](images/58.png)
 
-![Ma première idée](50.png)
+![Ma première idée](images/50.png)
 
-![Ma première idée](59.png)
+![Ma première idée](images/59.png)
 
-![Ma première idée](60.png)
+![Ma première idée](images/60.png)
 
-![Ma première idée](61.png)
+![Ma première idée](images/61.png)
 
-![Ma première idée](62.png)
+![Ma première idée](images/62.png)
 
-![Ma première idée](63.png)
+![Ma première idée](images/63.png)
 
 ![Ma première idée](64.png)
 
