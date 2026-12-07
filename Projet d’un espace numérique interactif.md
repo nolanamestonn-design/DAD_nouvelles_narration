@@ -198,16 +198,3 @@ Nouveau mot, nouvelle situation et je continue la même démarches que les préc
 
 ![Ma première idée](images/63.png)
 
-![Ma première idée](64.png)
-
-![Ma première idée](65.png)
-
-![Ma première idée](66.png)
-
-![Ma première idée](67.png)
-
-![Ma première idée](68.png)
-
-![Ma première idée](69.png) 
-
-mot
