@@ -180,21 +180,58 @@ Nouveau mot, nouvelle situation et je continue la même démarches que les préc
 
 ![Ma première idée](images/49.png)
 
-![Ma première idée](images/56.png)
+![Ma première idée](images/64.png)
+Voici les 27 mots à scanner prévu à l'origine dans le jeu, chaque mort à son type de censure asscoié, j'ai répartit de manière équitable, 3 mots par catégories de censure. Plus tard je choisi de supprimer 1 mot par catégorie, pour éviter que le jeu ne soit trop long, on à donc le jeu avec un total de 18 mots à scannés.
 
-![Ma première idée](images/57.png)
+Les mots supprimés sont : soldat, décolleté, blackface, église, moustache, squelette, bar, inscription et faucille. Ses suppresions sont avant tout du à mon trop grand nombre de mots proposer pour avoir un jeu pas trop long et également suite à mes choix personnels et mes attachement que je n'avait pas forcément avec ses mots qui proposer des exemples moins parlant selon moi et visuelment moins intuitif. 
 
-![Ma première idée](images/58.png)
+![Ma première idée](images/65.png)
+J'ai demander à claude de retravailler les visuels des descrptions en fin de comparaisons.
 
-![Ma première idée](images/50.png)
+![Ma première idée](images/66.png)
+J'ai eu l'idée de proposer une option multijoeurs, les joeurs sont alors en compétition et le joeur ayant trouver le plus de mots, remportera la partie. 
 
-![Ma première idée](images/59.png)
+![Ma première idée](images/67.png)
 
-![Ma première idée](images/60.png)
+Plus tard cette idée va alors changer dans ce projet... Les joueurs ne s'affronterons plus et devrons coopérer ensemble pour deviner les mots caviarder. 
 
-![Ma première idée](images/61.png)
+![Ma première idée](images/78.png)
+Mon premier test avec une partie de quatres joueurs.
 
-![Ma première idée](images/62.png)
+![Ma première idée](images/79.png)
+Une fois le QR code scanné les joueurs sont redirigé dans un salon comme salle d'attente, si le joueur est seul il peut lancer une partie solo, si d'autres personnes scanne le QR codes alors il verra d'autres pseudonymes apparaître.
 
-![Ma première idée](images/63.png)
+![Ma première idée](images/80.png)
+Si le joueur 1 fais un erreur dans sa proposition de mot alors le jeu demande aux joueur suivant de proposé une réponse, en multijoueur chaque joeur est autorisé à réaliser maximun 2 erreurs, si le joueur est seul un système de vie est présent, 3 erreurs sont autorisées, au dela le mot est dévoilé.
+
+![Ma première idée](images/68.png)
+
+Ce choix est selon moi plus cohérent dans ma façon de présenter ce mini jeu pas seulement comme un jeu vidéo mais surtout comme une source d'informations. L'aspect équipe et s'aider entre joueur pousse les autres à vouloir deviner, à comprendre les raisons et les questions qui ont poser problème autour du mot scanné.
+
+Les joueurs devront alors se mettre à la place de l'éditeur pour faire face à cette problèmatique et voir qu'elles raisonnement leurs semble le plus cohérent en fonction de la situation.
+
+![Ma première idée](images/69.png)
+
+![Ma première idée](images/70.png)
+
+Par la suite le ou les joueurs devront repérer le ou les différences présentes dans la version modifiée. Cela permet aux joueurs de situé et cibler la modifications.
+
+![Ma première idée](images/71.png)
+![Ma première idée](images/72.png)
+Ensuite les joueurs devront essayé de comprendre qui est à l'origine de cette censure et quelles sont les raisons derrière.
+
+![Ma première idée](images/77.png)
+![Ma première idée](images/75.png)
+Pour terminer un mot il y a donc une comparaison visuel et une descrption de quelques ligne qui permet de mettre tous le contexte face aux joueurs et de comprendre les problèmatique posées autour du mot.
+
+![Ma première idée](images/73.png)
+Le ou les joueurs voient termine leurs sessions, les 18 mots sont alors scannés et trouver, ils peuvent cliquer sur le bouton "enquête terminés".
+
+ Une animation se lance tous les mots scannés sont alors dévoillés dans l'ordre du scannage des joueurs.
+
+![Ma première idée](images/76.png)
+Pour terminer avec ce mini jeu j'ai mis en place une fiche qui résume l'enquête du ou des joueurs. 
+
+On y retrouve les questionnement suivants : Qui censure ? Les sujets abordés et un paragraphe "à retenir" pour rester dans l'aspect pédagogique de mon projet.
+
 
