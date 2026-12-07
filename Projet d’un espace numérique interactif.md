@@ -208,4 +208,6 @@ Nouveau mot, nouvelle situation et je continue la même démarches que les préc
 
 ![Ma première idée](68.png)
 
-![Ma première idée](69.png)
+![Ma première idée](69.png) 
+
+mot
