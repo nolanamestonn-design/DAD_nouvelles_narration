@@ -234,4 +234,15 @@ Pour terminer avec ce mini jeu j'ai mis en place une fiche qui résume l'enquêt
 
 On y retrouve les questionnement suivants : Qui censure ? Les sujets abordés et un paragraphe "à retenir" pour rester dans l'aspect pédagogique de mon projet.
 
+![Ma première idée](images/81.png)
+Le plan du batiments dans lequel se déroulera l'installation du jeu.
+![Ma première idée](images/82.png)
+Les premières propositions de claude pour représenter un parcours cohérents entre les mots et les différents censure abordées dans le projet.
+
+![Ma première idée](images/83.png)
+
+![Ma première idée](images/84.png)
+
+![Ma première idée](images/85.png)
+Le plan final qi sera gardé lors de l'accrochage pour permettre aux joueurs de se situé dans l'espace dédié.
 
