@@ -18,7 +18,7 @@ Un jeu vidéo peut recevoir plusieurs versions différentes d'un pays à l'autre
 ![Ma première idée](images/14.png)
 Mes premiers échages avec claude.ia sur le web, je lui transmet mes idées et on échange ensemble pour voir si les idées sont cohérente et pas complétement hors sujet avec ce que je veux étudier à propos de mon sujet de diplôme.
 
-Durant mes recherhces et mes échanges avec l'IA claude j'ai appris un nouveau termes qui était pour moi à ce jour encore inconnu. Le terme appris est le "CAVIARDAGE".
+Durant mes recherches et mes échanges avec l'IA claude j'ai appris un nouveau termes qui était pour moi à ce jour encore inconnu. Le terme appris est le "CAVIARDAGE".
 Le principe du caviardage revient à caché une partie d'un mot ou d'une phrase voir un paragraphe entier.
 
 ![Ma première idée](images/3.jpeg)
@@ -91,7 +91,7 @@ Contrairement à mon tout premier site où les joueurs étaient libre sur leurs 
 Si le visiteur trouve le bon terme, la mention « BONNE RÉPONSE » s'affiche. 
 
 Le mot est alors révélé et est accompagné de deux images qui comparent la version originale du jeu et sa version localisée.
- Une courte description explique enfin pourquoi cet élément a été modifié, voire censuré, lors de la localisation.
+Une courte description explique enfin pourquoi cet élément a été modifié, voire censuré, lors de la localisation.
 
 Ma deuxième référence artistique :
 ![Ma première idée](images/51.png)
@@ -123,14 +123,16 @@ Exemple d’un deuxième design générer par claude, le joueur scan un nouveau 
 
 
 ![Ma première idée](images/25.png)
-Première modification du design des mots à scanné, à l'aide de claude j'ai réajusté le design en donnant un design plus simple. 
+Première modification du design des panneaux à scanné, à l'aide de claude j'ai réajusté le design en donnant une police plus facilement scannable pour la reconnaissance des lettres de MindAR. 
 
-Je veux que les joueurs se concentrent sur le mot est non sur les motifs trop présents dans les anciennes version de mes panneaux.
+J'ai également opté pour des panneaux plus sobres et minimalistes, pas de design autour du mot pour éviter de perturber la lecture lors du scannage des mots. 
+
+Je veux que les joueurs se concentrent sur les mots et non sur les motifs trop présents dans les anciennes version des panneaux générer par claude.
 
 ![Ma première idée](images/28.png)
-J'ai opté pour la police Russo One, c'est une police épaisse avec angles arrondis, très proche des logos de jeux de course ou de combat des années 90.
+J'ai choisi la police Russo One, c'est une police épaisse avec des angles arrondis et très proche des logos de jeux de course ou de combat des années 90.
 
- C’est à mon sens une police claire et lisible de loin, et concernant les points d'ancrages pour les scans de l’ARKIT c’est optimal. 
+ C’est à mon sens une police claire et lisible de loin, et concernant les points d'ancrages pour les scans de MindAR c’est optimal. 
 
 ![Ma première idée](images/26.png)
 Je souhaite garder une cohérence graphique entre mes mots, même s' ils ne font pas partie de la même catégorie de censure ça permet aux joueur d’etre face a quelque de très neutre et de ne pas l'avoir d'indice visuel trop rapidement  
