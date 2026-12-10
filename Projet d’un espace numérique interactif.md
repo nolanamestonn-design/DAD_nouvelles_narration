@@ -135,66 +135,72 @@ J'ai choisi la police Russo One, c'est une police épaisse avec des angles arron
  C’est à mon sens une police claire et lisible de loin, et concernant les points d'ancrages pour les scans de MindAR c’est optimal. 
 
 ![Ma première idée](images/26.png)
-Je souhaite garder une cohérence graphique entre mes mots, même s' ils ne font pas partie de la même catégorie de censure ça permet aux joueur d’etre face a quelque de très neutre et de ne pas l'avoir d'indice visuel trop rapidement  
+Je souhaite garder une cohérence graphique entre chacun de mes mots, même s'ils ne font pas partie de la même catégorie de censure ce choix me permet de mettre les joueurs face au mot avec le plus de neutralité possible.
 
 ![Ma première idée](images/27.png)
 Nouveau mot et nouvelle situation, une nouvelle comparaison avec un nouveau mot à deviner, je continu la même procédure que mes mots précédents. 
 
-Je demande à claude de me générer dans le même style le mot caviarder avec la police Russo one je glisse l’image dans le code ainsi que mes deux images de comparaison en lien avec le mot et une description qui vient expliquer de façon pédagogique le pourquoi du comment la version occidentale/locale à modifier tels éléments graphiques ou textes.
+Par la suite je demande à claude de me générer dans le même style un nouveau panneau avec un mot caviarder avec la police Russo one, je glisse l’image dans le code ainsi que mes deux images de comparaison en lien avec le mot et une description expliquant la situation ayant posée problème dans la version occidentale/locale du jeu concerné.
 
 
 ![Ma première idée](images/30.png)
-Suite au scan du qr code une camarade à eu accès au site du mini jeu. C'était mon premier test de mise en espace. J'ai alors mis mes trois premiers mots et le qr code. 
+Suite au scan du qr code une camarade à eu accès au mini jeu. C'était mon premier test de mise en espace, j'ai alors mis mes trois premiers mots imprimés et le qr code. 
 
 ![Ma première idée](images/31.png)
-Ma camarade à commencé à scanner l’un des trois mots de son choix, j’ai juste mis cote à cote mes trois premiers mots, il n’y a pas d’ordre de scannage, elle à donc commencer par celui de sont choix.
+Ma camarade à commencé à scanner l’un des trois mots de son choix, j’ai mis côte à côte mes trois premiers mots.
 
 ![Ma première idée](images/32.png)
-Un système de vie est mis en place évidemment pour rappeler l’aspect jeu vidéo ludique et rendre cette expérience divertissante, ce système de vies et aussi présent pour ne pas bloquer les joueurs et qu'ils puissent accèder aux informations que je veux transmettre.
+Un système de vie est mis en place pour donner un aspect ludique et divertissant au projet, ce système de vie est aussi présent pour ne pas bloquer les joueurs sur un mot et pour qu'ils puissent accèder aux informations que je veux transmettre.
 
- L’objectif est de leurs fournir des connaissances autour du sujet qui concerne la censure de localisation dans le domaine du jeux-vidéo. Le joueur à alors trois essais pour trouver le mot complet. 
+L’objectif est de leurs fournir des connaissances autour de mon sujet. Le joueur à alors trois essais pour trouver le mot complet. 
 
 Si il échoue une première fois un indice dévoilant la catégorie dans laquelle appartient le mot apparaît, et au bout de deux erreurs une lettre dans la partie caviardée se dévoile. 
 
 ![Ma première idée](images/33.png)
-Après ce premier test avec ma camarade, nous avons eu un rapide échange, je voulais savoir si le jeu était intuitif, clair et cohérent dans ce que je voulais transmettre. Elle m'affirme que le jeu est clair, les consignes sont simples et l’interface est intuitive. 
+Après ce premier test avec ma camarade, nous avons eu un rapide échange, je voulais savoir si le jeu était intuitif, clair et cohérent dans ce que je voulais transmettre. 
 
 ![Ma première idée](images/34.png)
-En voyant ma camarade faire les premiers essai de mon jeu, j'ai eu l'idée de ne peut me contenté de seulement installer des mots et les scanné, je veux rendre ça encore plus divertissant en les installant partout dans un espace. 
+En observant ma camarade faire les premiers essai de mon jeu, j'ai voulu installer mes mots imprimés et en les installant partout dans un espace donné de la cohérence lors de mon accrochage final. 
 
-Je vais mettre en place un système de progression pour inciter les joueurs à scanner tous les mots et surtout à les chercher, un peu comme si nous étions joueurs mais aussi acteurs, on va pas seulement jouer on va parcourir un espace comme si on parcourir des donnée piraté on qu’on changé de localisation ce qui fait échos avec le titre de mon projet, la censure de localisation dans le jeu vidéo.
+Un système de progression est mis en place, cela pemettra aux joueurs de scanner tous les mots et surtout à les chercher dans l'espace, un peu comme si nous étions joueurs mais aussi acteurs, les joueurs ne vont pas seulement jouer. 
+
+En donnant aux joueurs la possibilité de parcourir un espace à travers divers mots me permet de donner du sens à mon installation. Mon installation est pensé pour raconter chaque catégories de censure présente dans la localisation des jeux vidéo. 
+
+Le parcours suit une gradation allant d'une simple bouteille de champagne effacée jusqu'à la réécriture de l'histoire d'un jeu, chaque étape révèle une censure plus profonde que la précédente.
 
 ![Ma première idée](images/35.png)
-Première apparition du système de progression sous formes de dossier à obtenir, une fois tous les dossier obtenues un message de récompense apparaît.
+Première apparition du système de progression sous formes de dossier à obtenir, une fois tous les dossier obtenus un message de récompense apparaît.
 
 ![Ma première idée](images/36.png)
 Deuxième dossier obtenu ! 
 
 ![Ma première idée](images/37.png)
-Dernier dossier obtenu ! Une fois le dernier mot trouver parmis tous les dossier à chercher le message de récompense apparaît
+Dernier dossier obtenu ! Une fois le dernier mot trouver, un message de récompense apparaît.
 
 ![Ma première idée](images/38.png)
-Le message de récompense est obtenu, le joueur à tout scanné, le jeu est terminé.
+Le message de récompense obtenu, le joueur à tout scanné, le jeu est terminé.
 
 ![Ma première idée](images/39.png)
-Lors de mon premier test ma camarade avait des difficultés avec certains mot en français, le mot SANG était pour elle une évidence, elle savait que c'était sa mais impossible de traduire elle n'avais que le mot en traduction anglaise, elle était alors bloqué.
+Lors de mon premier test ma camarade avait des difficultés avec certains mots en français, le mot SANG était pour elle une évidence, elle savait que c'était cela mais impossible de traduire, elle n'avais que le mot en traduction anglaise, elle était alors bloqué.
 
-J'ai donc mis deux cases à choisir en fonction de la langue à laquelle le joueur est le plus à l'aise pour découvrir le mot, le mot en français ou en anglais reste le même et à la même signification. Si un joueur décide de cliquer sur English il va donc pouvoir entrer le mot qui pense avoir trouver en anglais et une fois trouver ou les trois vie perdue, il aura aussi accès aux comparatif de la version original du jeu et sa version locale censuré accompagnée d'une description mais donc en anglais car sa réponse à était rédigé en anglais.
+J'ai donc mis deux cases à choisir en fonction de la langue à laquelle le joueur serait le plus à l'aise pour découvrir le mot. Le mot en français ou en anglais reste le même et à la même signification.
+
+Si un joueur décide de cliquer sur English il va donc pouvoir entrer le mot qui pense avoir trouver en anglais et une fois trouver ou les trois vie perdue, les joueurs pourront aussi accès aux comparatif de la version original du jeu et sa version locale censuré accompagnée d'une description mais donc en anglais car sa réponse à était rédigé en anglais.
 
 ![Ma première idée](images/40.png)
-Sur un google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le web, j'ai donc une trace globale de mes prompts ce qui mon permit d'avoir les résultats présents.
+Sur un google doc j'ai copié collé l'ensemble de mes discussions avec l'IA claude sur le web, j'ai donc une trace globale de mes prompts ce qui me permais d'avoir les résultats présents de mon site.
 
 ![Ma première idée](images/41.png)
 
 ![Ma première idée](images/42.png)
-Sur un autre google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le terminal cette fois, j'ai donc une trace globale de mes prompts également, est le plus important j'ai donc toutes les démarches que l'IA à du effectuer pour pouvoir produire et générer des visuels.
+Sur un autre google doc j'ai copié collé l'ensemble de ma discussion avec l'IA claude sur le terminal cette fois, j'ai donc une trace globale de mes prompts également, est le plus important j'ai donc toutes les démarches que l'IA à du effectuer pour pouvoir produire et générer les visuels de mon site.
 
 ![Ma première idée](images/43.png)
 
 ![Ma première idée](images/44.png)
 
 ![Ma première idée](images/45.png)
-Nouveau mot, nouvelle situation et je continue la même démarches que les précédents mots ainsi de suite.
+Nouveau mot, nouvelle situation et je continue la même démarches que les précédents mots et ainsi de suite.
 
 ![Ma première idée](images/46.png)
 
@@ -205,15 +211,17 @@ Nouveau mot, nouvelle situation et je continue la même démarches que les préc
 ![Ma première idée](images/49.png)
 
 ![Ma première idée](images/64.png)
-Voici les 27 mots à scanner prévu à l'origine dans le jeu, chaque mort à son type de censure asscoié, j'ai répartit de manière équitable, 3 mots par catégories de censure. Plus tard je choisi de supprimer 1 mot par catégorie, pour éviter que le jeu ne soit trop long, on à donc le jeu avec un total de 18 mots à scannés.
+Voici les 27 mots à scanner prévu à l'origine dans le jeu, chaque mort à son type de censure asscoié, j'ai répartit de manière équitable, 3 mots par catégories de censure. Plus tard je choisi de supprimer 1 mot par catégorie, pour éviter que le jeu ne soit trop long ainsi que l'accrochage, on à donc le jeu avec un total de 18 mots à scannés.
 
-Les mots supprimés sont : soldat, décolleté, blackface, église, moustache, squelette, bar, inscription et faucille. Ses suppresions sont avant tout du à mon trop grand nombre de mots proposer pour avoir un jeu pas trop long et également suite à mes choix personnels et mes attachement que je n'avait pas forcément avec ses mots qui proposer des exemples moins parlant selon moi et visuelment moins intuitif. 
+Les mots supprimés sont : soldat, décolleté, blackface, église, moustache, squelette, bar, inscription et faucille. Ses suppresions sont avant tout du à mon trop grand nombre de mots proposer et pour ne pas avoir un jeu trop long. 
+
+Certains mots ont été retirés selon mes choix personnels, je n'avais pas d'attachement particulier pour eux, et ils proposaient des exemples moins parlants et visuellement moins intuitifs.
 
 ![Ma première idée](images/65.png)
-J'ai demander à claude de retravailler les visuels des descrptions en fin de comparaisons.
+J'ai demander à claude de retravailler les visuels des descriptions en fin de comparaisons.
 
 ![Ma première idée](images/66.png)
-J'ai eu l'idée de proposer une option multijoeurs, les joeurs sont alors en compétition et le joeur ayant trouver le plus de mots, remportera la partie. 
+J'ai eu l'idée de proposer une option multijoueurs, les joueurs sont alors en compétition.
 
 ![Ma première idée](images/67.png)
 
@@ -223,16 +231,17 @@ Plus tard cette idée va alors changer dans ce projet... Les joueurs ne s'affron
 Mon premier test avec une partie de quatres joueurs.
 
 ![Ma première idée](images/79.png)
-Une fois le QR code scanné les joueurs sont redirigé dans un salon comme salle d'attente, si le joueur est seul il peut lancer une partie solo, si d'autres personnes scanne le QR codes alors il verra d'autres pseudonymes apparaître.
+Une fois le QR code scanné les joueurs sont redirigé dans un salon comme salle d'attente, si le joueur est seul il peut lancer une partie solo, si d'autres personnes scanne le QR code alors d'autres pseudonymes apparaîtront.
 
 ![Ma première idée](images/80.png)
-Si le joueur 1 fais un erreur dans sa proposition de mot alors le jeu demande aux joueur suivant de proposé une réponse, en multijoueur chaque joeur est autorisé à réaliser maximun 2 erreurs, si le joueur est seul un système de vie est présent, 3 erreurs sont autorisées, au dela le mot est dévoilé.
+Si le joueur un fais une erreur dans sa proposition de mot alors le jeu demande au joueur suivant de proposé une réponse. 
+
+En multijoueur chaque joueur est autorisé à réaliser maximum deux erreurs, si le joueur est seul, le système de vie est présent, 3 erreurs sont autorisées, au-dela, le mot est dévoilé.
 
 ![Ma première idée](images/68.png)
+Ce choix est selon moi plus cohérent dans ma façon de présenter ce mini jeu pas seulement comme un jeu vidéo mais surtout comme une source d'informations. L'aspect équipe et s'aider entre joueurs pousse les autres à vouloir deviner,trouver et à comprendre les raisons et les questions qui ont poser problème autour du mot scanné.
 
-Ce choix est selon moi plus cohérent dans ma façon de présenter ce mini jeu pas seulement comme un jeu vidéo mais surtout comme une source d'informations. L'aspect équipe et s'aider entre joueur pousse les autres à vouloir deviner, à comprendre les raisons et les questions qui ont poser problème autour du mot scanné.
-
-Les joueurs devront alors se mettre à la place de l'éditeur pour faire face à cette problèmatique et voir qu'elles raisonnement leurs semble le plus cohérent en fonction de la situation.
+Les joueurs devront alors se mettre à la place de l'éditeur, comme pour faire face à cette problèmatique et voir qu'elles raisonnement leurs semble le plus cohérent en fonction de la situation.
 
 ![Ma première idée](images/69.png)
 
@@ -242,27 +251,27 @@ Par la suite le ou les joueurs devront repérer le ou les différences présente
 
 ![Ma première idée](images/71.png)
 ![Ma première idée](images/72.png)
-Ensuite les joueurs devront essayé de comprendre qui est à l'origine de cette censure et quelles sont les raisons derrière.
+Ensuite les joueurs devront essayé de comprendre qui est à l'origine de cette censure et quelles sont les raisons derrières.
 
 ![Ma première idée](images/77.png)
 ![Ma première idée](images/75.png)
-Pour terminer un mot il y a donc une comparaison visuel et une descrption de quelques ligne qui permet de mettre tous le contexte face aux joueurs et de comprendre les problèmatique posées autour du mot.
+Pour terminer un mot il y a donc une comparaison visuel et une descrption de quelques ligne qui permet de mettre tous le contexte face aux joueurs. Cela permet ainsi de comprendre les problèmatique posées autour du mot.
 
 ![Ma première idée](images/73.png)
-Le ou les joueurs voient termine leurs sessions, les 18 mots sont alors scannés et trouver, ils peuvent cliquer sur le bouton "enquête terminés".
+Lorque que les 18 mots sont alors scannés et trouver, le ou les joueurs voient leurs sessions se terminer, ils peuvent cliquer sur le bouton "enquête terminés".
 
- Une animation se lance tous les mots scannés sont alors dévoillés dans l'ordre du scannage des joueurs.
+Une animation se joue et tous les mots caviardés sont alors dévoillés dans l'ordre du scannage des joueurs.
 
 ![Ma première idée](images/76.png)
-Pour terminer avec ce mini jeu j'ai mis en place une fiche qui résume l'enquête du ou des joueurs. 
+Pour terminer avec ce mini jeu j'ai mis en place une fiche qui résume l'enquête des joueurs. 
 
-On y retrouve les questionnement suivants : Qui censure ? Les sujets abordés et un paragraphe "à retenir" pour rester dans l'aspect pédagogique de mon projet.
+On y retrouve les questionn suivantes, Qui censure ? Les sujets abordés et un paragraphe "à retenir".
 
 ![Ma première idée](images/81.png)
-J'ai pris en photo le plan du batiments dans lequel se déroulera l'installation du jeu.
+J'ai pris en photo le plan du bâtiment dans lequel se déroulera l'installation du projet.
 
 ![Ma première idée](images/82.png)
-Les premières propositions de claude pour représenter un parcours cohérents entre les mots et les différents censure abordées dans le projet.
+Les premières propositions de claude pour représenter un parcours cohérents entre les mots et les différents censure abordées.
 
 ![Ma première idée](images/83.png)
 La seconde proposition proposé par claude pour organiser mon installation dans l'espace.
@@ -273,4 +282,4 @@ La troisième proposition proposé par claude, ce plan sera celui qui se rapproc
 ![Ma première idée](images/85.png)
 Le plan final qui sera gardé lors de l'accrochage pour permettre aux joueurs de se situé dans l'espace dédié.
 
-Les joueurs suivront alors le plan de l'enquête, ils découvriront au fur et à mesure des mots que la censure peut avoir plusieurs types et catégories différentes.
+Les joueurs suivront alors le plan de l'enquête, ils découvriront le parcours qui suit une gradation allant d'une censure étant une simple modifications visuelde jusqu'à la supression, voir même l'interdiction d'éditer un jeu vidéo, chaque étape révèle une censure plus profonde que la précédente.
