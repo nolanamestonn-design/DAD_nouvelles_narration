@@ -283,3 +283,25 @@ La troisième proposition proposé par claude, ce plan sera celui qui se rapproc
 Le plan final qui sera gardé lors de l'accrochage pour permettre aux joueurs de se situé dans l'espace dédié.
 
 Les joueurs suivront alors le plan de l'enquête, ils découvriront le parcours qui suit une gradation allant d'une censure étant une simple modifications visuelde jusqu'à la supression, voir même l'interdiction d'éditer un jeu vidéo, chaque étape révèle une censure plus profonde que la précédente.
+
+![Ma première idée](images/86.png)
+Pour finir j'ai demander à claude de me créer une grille pour m'aider lors de mon installation à placer chaque mots dans leurs espaces dédiés.
+
+Des photos de mon installations, en suivant le plan de l'enquête j'ai placé mes mots au zone indiqué sur le plan.
+![Ma première idée](images/87.png)
+
+![Ma première idée](images/88.png)
+
+![Ma première idée](images/89.png)
+
+![Ma première idée](images/90.png)
+
+![Ma première idée](images/91.png)
+
+![Ma première idée](images/92.png)
+
+![Ma première idée](images/93.png)
+
+![Ma première idée](images/94.png)
+
+
