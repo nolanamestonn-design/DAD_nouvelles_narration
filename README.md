@@ -5,14 +5,14 @@
 **Thématique :** la censure dans le domaine du jeu vidéo.
 **Sujet de diplôme :** la censure par la localisation (L10n) dans le jeu vidéo.
 
-> 📖 **Le dossier complet du projet (texte, images, vidéo) :**
+> 📖 **Le dossier complet du projet :**
 > [Projet d'un espace numérique interactif](Projet%20d%E2%80%99un%20espace%20num%C3%A9rique%20interactif.md)
 
 ---
 
-## Le projet en bref
+## Le projet 
 
-*Mots caviardés* est une installation interactive. Des mots caviardés, c'est-à-dire en partie cachés, sont imprimés et répartis dans l'espace. Le visiteur scanne un QR code pour ouvrir le mini-jeu sur son téléphone, Android ou iPhone. Il cherche ensuite les mots dans l'espace et les scanne un à un (reconnaissance d'image avec MindAR).
+*Mots caviardés* est une installation interactive. Des mots caviardés, c'est-à-dire en partie cachés, sont imprimés et répartis dans l'espace. Le joueur scanne un QR code pour ouvrir le mini-jeu sur son téléphone, Android ou iPhone. Il cherche ensuite les mots dans l'espace et les scanne un à un grace à une reconnaissance d'image nommé MindAR.
 
 Pour chaque mot scanné :
 1. le joueur propose la fin du mot, en français ou en anglais ;
