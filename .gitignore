@@ -1,3 +1,4 @@
 *.HEIC
 *.mp4
 !images/motscaviardes.mp4
+.DS_Store
