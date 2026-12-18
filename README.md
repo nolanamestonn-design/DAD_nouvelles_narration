@@ -1,6 +1,6 @@
 # Mots caviardés · Projet d'un espace numérique interactif
 
-**Cours DAD · Nouvelles narrations · ESAD Orléans · 2026-2027**
+**Cours DAD_Nouvelles_narrations · 2026-2027**
 
 **Thématique :** la censure dans le domaine du jeu vidéo.
 **Sujet de diplôme :** la censure par la localisation (L10n) dans le jeu vidéo.
