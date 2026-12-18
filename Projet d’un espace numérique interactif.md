@@ -308,4 +308,4 @@ Des photos de mon installations, en suivant le plan de l'enquête j'ai placé me
 
 [![Vidéo : test du jeu Mots caviardés (cliquer pour la lancer)](images/motscaviardes-apercu.jpg)](images/motscaviardes.mp4)
 
-*▶ Cliquer sur l'image pour voir la vidéo du test (11 min 43).*
+*▶ Cliquer sur l'image pour voir la vidéo 
